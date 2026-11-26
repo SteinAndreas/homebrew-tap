@@ -17,7 +17,8 @@ cask "vp-engineering-tool" do
   end
 
   # MACOSX_DEPLOYMENT_TARGET der App ist 26.0; :tahoe ist Homebrews Name dafür.
-  depends_on macos: ">= :tahoe"
+  # Die Symbolform bedeutet „mindestens“; die Vergleichsform ">= :tahoe" ist deprecated.
+  depends_on macos: :tahoe
 
   app "VPEngineeringTool.app"
 
